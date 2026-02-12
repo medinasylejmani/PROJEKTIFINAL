@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Bar Valerie</title>
+    <link rel="stylesheet" href="projektifinal.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand">Valerie</a>
+            <nav class="site-nav">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>Welcome to Cafe Bar Valerie</h1>
+                <p class="tagline">Warm coffee. A cozy vibe. Friendly faces.</p>
+                <div>
+                    <a href="#menu" class="btn btn-primary">View Our Menu</a>
+                    <a href="#order" class="btn btn-secondary">Order Online</a>
+                </div>
+            </div>
+            <div class="hero-bg">
+                <img class="bg-img active" src="cafe bar valerie.jpg" alt="Valerie Cafe background 1">
+                <img class="bg-img" src="WhatsApp Image 2026-01-24 at 7.05.42 PM (1).jpeg" alt="Valerie Cafe background 2">
+            </div>
+        </section>
+
+        <section id="menu" class="menu section">
+            <div class="container">
+                <h2>Our Menu</h2>
+                <p class="lead">Discover our carefully curated selection of beverages, each made with the finest ingredients and served with love.</p>
+                <div class="menu-grid">
+                    <div class="menu-link" data-info="latte">
+                        <article class="menu-item">
+                            <img src="latte.jfif" alt="Classic Latte">
+                            <h3>Classic Latte</h3>
+                            <p class="desc">Espresso with steamed milk and a delicate foam.</p>
+                            <div class="price">$1.50</div>
+                            <button class="btn btn-primary order-btn" data-drink="Latte" data-varieties='["Classic Latte", "Vanilla Latte", "Caramel Latte", "Hazelnut Latte"]'>Order Now</button>
+                        </article>
+                    </div>
+                    <div class="menu-link" data-info="cold-drink">
+                        <article class="menu-item">
+                            <img src="cold drinks.jfif" alt="Cold Drink">
+                            <h3>Cold drink</h3>
+                            <p class="desc"> Cold,refreshing and not pricey</p>
+                            <div class="price">$1.20</div>
+                            <button class="btn btn-primary order-btn" data-drink="Cold Drink" data-varieties='["Iced Coffee", "Lemonade", "Iced Tea", "Soda"]'>Order Now</button>
+                        </article>
+                    </div>
+                    <div class="menu-link" data-info="cocktail">
+                        <article class="menu-item">
+                            <img src="cocktail.jfif" alt="Cocktail">
+                            <h3>Cocktails .</h3>
+                            <p class="desc">Cold,Refreshing and fruity.</p>
+                            <div class="price">$6.75</div>
+                            <button class="btn btn-primary order-btn" data-drink="Cocktails" data-varieties='["Mojito", "Margarita", "Cosmopolitan", "Piña Colada"]'>Order Now</button>
+                        </article>
+                    </div>
+                    <div class="menu-link" data-info="hot-chocolate">
+                        <article class="menu-item">
+                            <img src="hot chocolate.jfif" alt="Hot Chocolate">
+                            <h3>Hot chocolate</h3>
+                            <p class="desc">Warm, tasty and creamy.</p>
+                            <div class="price">$3.00</div>
+                            <button class="btn btn-primary order-btn" data-drink="Hot Chocolate" data-varieties='["Classic Hot Chocolate", "Vanilla Hot Chocolate", "Caramel Hot Chocolate", "Mint Hot Chocolate"]'>Order Now</button>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="latte-info" class="drink-details section">
+            <div class="container">
+                <h2>Classic Latte</h2>
+                <img src="latte.jfif" alt="Classic Latte" style="max-width: 300px; float: left; margin-right: 20px;">
+                <p>Indulge in our Classic Latte, a perfect blend of rich espresso and steamed milk topped with delicate foam. Made with high-quality beans and fresh milk, it's the ideal choice for a comforting start to your day.</p>
+                <p><strong>Ingredients:</strong> Espresso, steamed milk, foam.</p>
+                <p><strong>Price:</strong> $1.50</p>
+                <h3>Varieties:</h3>
+                <ul>
+                    <li>Classic Latte</li>
+                    <li>Vanilla Latte</li>
+                    <li>Caramel Latte</li>
+                    <li>Hazelnut Latte</li>
+                </ul>
+                <a href="#menu" class="btn btn-secondary">Back to Menu</a>
+            </div>
+        </section>
+
+        <section id="cold-drink-info" class="drink-details section">
+            <div class="container">
+                <h2>Cold Drink</h2>
+                <img src="cold drinks.jfif" alt="Cold Drink" style="max-width: 300px; float: left; margin-right: 20px;">
+                <p>Refresh yourself with our Cold Drink, a chilled beverage that's both affordable and invigorating. Perfect for hot days or whenever you need a cool pick-me-up.</p>
+                <p><strong>Ingredients:</strong> Various cold beverages available.</p>
+                <p><strong>Price:</strong> $1.20</p>
+                <h3>Varieties:</h3>
+                <ul>
+                    <li>Iced Coffee</li>
+                    <li>Lemonade</li>
+                    <li>Iced Tea</li>
+                    <li>Soda</li>
+                </ul>
+                
+                <a href="#menu" class="btn btn-secondary">Back to Menu</a>
+            </div>
+        </section>
+
+        <section id="cocktail-info" class="drink-details section">
+            <div class="container">
+                <h2>Cocktails</h2>
+                <img src="cocktail.jfif" alt="Cocktail" style="max-width: 300px; float: left; margin-right: 20px;">
+                <p>Enjoy our refreshing Cocktails, crafted with fresh fruits and premium spirits. Each sip is a burst of flavor, ideal for relaxing evenings or special occasions.</p>
+                <p><strong>Ingredients:</strong> Fresh fruits, spirits, mixers.</p>
+                <p><strong>Price:</strong> $6.75</p>
+                <h3>Varieties:</h3>
+                <ul>
+                    <li>Mojito</li>
+                    <li>Margarita</li>
+                    <li>Cosmopolitan</li>
+                    <li>Piña Colada</li>
+                </ul>
+                <a href="#menu" class="btn btn-secondary">Back to Menu</a>
+            </div>
+        </section>
+
+        <section id="hot-chocolate-info" class="drink-details section">
+            <div class="container">
+                <h2>Hot Chocolate</h2>
+                <img src="hot chocolate.jfif" alt="Hot Chocolate" style="max-width: 300px; float: left; margin-right: 20px;">
+                <p>Cozy up with our Hot Chocolate, a warm and creamy delight made with rich cocoa and topped with whipped cream. The perfect comfort drink for chilly days.</p>
+                <p><strong>Ingredients:</strong> Cocoa, milk, cream.</p>
+                <p><strong>Price:</strong> $3.00</p>
+                <h3>Varieties:</h3>
+                <ul>
+                    <li>Classic Hot Chocolate</li>
+                    <li>Vanilla Hot Chocolate</li>
+                    <li>Caramel Hot Chocolate</li>
+                    <li>Mint Hot Chocolate</li>
+                </ul>
+                
+                <a href="#menu" class="btn btn-secondary">Back to Menu</a>
+            </div>
+        </section>
+
+        <section id="about" class="about section">
+            <div class="container">
+                <h2>About Valerie</h2>
+                <p>Valerie is more than just a cafe—it's a warm, welcoming space in the heart of our community. Whether you're seeking a quiet moment with a good book, catching up with friends, or simply enjoying a perfectly crafted beverage, our cozy atmosphere and friendly service make every visit special.</p>
+            </div>
+        </section>
+
+        <section id="order" class="order-online section">
+            <div class="container">
+                <h2>Order Online</h2>
+                <p class="lead">Can't make it to our cafe? No problem! Order your favorite drinks online and we'll have them ready for pickup or delivery.</p>
+                <div class="order-options">
+                    <div class="order-card">
+                        <h3>Quick Order</h3>
+                        <p>Browse our menu and place your order directly.</p>
+                        <a href="#menu" class="btn btn-primary">Start Ordering</a>
+                    </div>
+                    <div class="order-card">
+                        <h3>Call Us</h3>
+                        <p>Call us at (555) 123-4567 to place your order.</p>
+                        <a href="tel:+15551234567" class="btn btn-primary">Call Now</a>
+                    </div>
+                    <div class="order-card">
+                        <h3>Email</h3>
+                        <p>Send us an email with your order request.</p>
+                        <a href="mailto:hello@valeriecafe.example" class="btn btn-primary">Email Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section">
+            <div class="container contact-grid">
+                <div>
+                    <h2>Visit Us</h2>
+                    <p><strong>Address:</strong><br>123 Morning Lane<br>Our Little City</p>
+                    <p><strong>Hours:</strong><br>Open daily 7:00 AM — 5:00 PM</p>
+                </div>
+                <div>
+                    <h2>Get In Touch</h2>
+                    <p><strong>Email:</strong><br><a href="mailto:hello@valeriecafe.example">hello@valeriecafe.example</a></p>
+                    <p><strong>Phone:</strong><br><a href="tel:+15551234567">(555) 123-4567</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="map" class="map section">
+            <div class="container">
+                <h2>Find Us On The Map</h2>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2962.127198752439!2d20.651174071164046!3d42.061892853234184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1353c3232f7a244d%3A0x7412962a3a954ae1!2sValerie!5e0!3m2!1sen!2s!4v1769527104672!5m2!1sen!2s" width="100%" height="450" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Drink Info Modal -->
+    <div id="drink-info-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="drink-info-content">
+                <!-- Content will be populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Modal -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Place Your Order</h2>
+            <form id="order-form">
+                <label for="drink-type">Drink:</label>
+                <input type="text" id="drink-type" readonly>
+
+                <label for="variety">Variety:</label>
+                <select id="variety">
+                    <!-- Options will be populated by JS -->
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" min="1" value="1">
+
+                <label for="customer-name">Name:</label>
+                <input type="text" id="customer-name" required>
+
+                <label for="customer-email">Email:</label>
+                <input type="email" id="customer-email" required>
+
+                <label for="customer-phone">Phone:</label>
+                <input type="tel" id="customer-phone" required>
+
+                <button type="submit" class="btn btn-primary">Proceed to Checkout</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content checkout-content">
+            <span class="close">&times;</span>
+            <h2>Checkout</h2>
+            <div class="checkout-container">
+                <div class="checkout-summary">
+                    <h3>Order Summary</h3>
+                    <div id="checkout-items"></div>
+                    <div class="checkout-total">
+                        <strong>Total: $<span id="checkout-total">0.00</span></strong>
+                    </div>
+                </div>
+                <div class="checkout-payment">
+                    <h3>Payment Details</h3>
+                    <form id="payment-form">
+                        <div class="form-group">
+                            <label for="card-name">Cardholder Name:</label>
+                            <input type="text" id="card-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-number">Card Number:</label>
+                            <input type="text" id="card-number" placeholder="1234 5678 9012 3456" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry">Expiry Date:</label>
+                                <input type="text" id="expiry" placeholder="MM/YY" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV:</label>
+                                <input type="text" id="cvv" placeholder="123" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Complete Payment</button>
+                        <button type="button" class="btn btn-secondary" id="back-to-order">Back to Order</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year"></span> Valerie Cafe — All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // small script to insert current year (keeps site pure HTML/CSS but this tiny line is optional)
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script>
+        // Background rotator: cycles images every 5 seconds with crossfade
+        (function(){
+            const images = [
+                "cafe bar valerie.jpg",
+                "WhatsApp Image 2026-01-24 at 7.05.42 PM (1).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.42 PM (2).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.42 PM.jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.43 PM.jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.48 PM.jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.49 PM.jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.56 PM (1).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.56 PM.jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.57 PM (2).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.57 PM (3).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.57 PM (4).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.58 PM (1).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.58 PM (2).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.58 PM (3).jpeg",
+                "WhatsApp Image 2026-01-24 at 7.05.58 PM.jpeg"
+            ];
+
+            // preload
+            images.forEach(src=>{ const i=new Image(); i.src=src; });
+
+            const bgImgs = document.querySelectorAll('.hero-bg .bg-img');
+            if(!bgImgs || bgImgs.length < 2) return;
+
+            let current = 0;
+
+            function showNext(){
+                const next = (current + 1) % images.length;
+                const activeEl = document.querySelector('.hero-bg .bg-img.active');
+                const otherEl = Array.from(bgImgs).find(el=>!el.classList.contains('active'));
+                if(otherEl){
+                    otherEl.src = images[next];
+                    // force reflow then swap classes for transition
+                    void otherEl.offsetWidth;
+                    otherEl.classList.add('active');
+                    activeEl.classList.remove('active');
+                } else {
+                    // fallback: swap srcs
+                    bgImgs[0].classList.toggle('active');
+                    bgImgs[1].classList.toggle('active');
+                }
+                current = next;
+            }
+
+            // start interval
+            setInterval(showNext, 5000);
+        })();
+
+        // Menu link handler - open info modal
+        const drinkInfoModal = document.getElementById('drink-info-modal');
+        const drinkInfoContent = document.getElementById('drink-info-content');
+        const drinkInfoClose = drinkInfoModal.querySelector('.close');
+
+        const drinkInfos = {
+            latte: {
+                title: 'Classic Latte',
+                image: 'latte.jfif',
+                description: 'Indulge in our Classic Latte, a perfect blend of rich espresso and steamed milk topped with delicate foam. Made with high-quality beans and fresh milk, it\'s the ideal choice for a comforting start to your day.',
+                ingredients: 'Espresso, steamed milk, foam.',
+                price: '$1.50',
+                varieties: ['Classic Latte', 'Vanilla Latte', 'Caramel Latte', 'Hazelnut Latte']
+            },
+            'cold-drink': {
+                title: 'Cold Drink',
+                image: 'cold drinks.jfif',
+                description: 'Refresh yourself with our Cold Drink, a chilled beverage that\'s both affordable and invigorating. Perfect for hot days or whenever you need a cool pick-me-up.',
+                ingredients: 'Various cold beverages available.',
+                price: '$1.20',
+                varieties: ['Iced Coffee', 'Lemonade', 'Iced Tea', 'Soda']
+            },
+            cocktail: {
+                title: 'Cocktails',
+                image: 'cocktail.jfif',
+                description: 'Enjoy our refreshing Cocktails, crafted with fresh fruits and premium spirits. Each sip is a burst of flavor, ideal for relaxing evenings or special occasions.',
+                ingredients: 'Fresh fruits, spirits, mixers.',
+                price: '$6.75',
+                varieties: ['Mojito', 'Margarita', 'Cosmopolitan', 'Piña Colada']
+            },
+            'hot-chocolate': {
+                title: 'Hot Chocolate',
+                image: 'hot chocolate.jfif',
+                description: 'Cozy up with our Hot Chocolate, a warm and creamy delight made with rich cocoa and topped with whipped cream. The perfect comfort drink for chilly days.',
+                ingredients: 'Cocoa, milk, cream.',
+                price: '$3.00',
+                varieties: ['Classic Hot Chocolate', 'Vanilla Hot Chocolate', 'Caramel Hot Chocolate', 'Mint Hot Chocolate']
+            }
+        };
+
+        document.querySelectorAll('.menu-link').forEach(link => {
+            link.addEventListener('click', function() {
+                const infoKey = this.getAttribute('data-info');
+                const info = drinkInfos[infoKey];
+                if (info) {
+                    drinkInfoContent.innerHTML = `
+                        <h2>${info.title}</h2>
+                        <img src="${info.image}" alt="${info.title}" style="max-width: 300px; float: left; margin-right: 20px; border-radius: 10px;">
+                        <p>${info.description}</p>
+                        <p><strong>Ingredients:</strong> ${info.ingredients}</p>
+                        <p><strong>Price:</strong> ${info.price}</p>
+                        <h3>Varieties:</h3>
+                        <ul>
+                            ${info.varieties.map(v => `<li>${v}</li>`).join('')}
+                        </ul>
+                    `;
+                    drinkInfoModal.style.display = 'block';
+                }
+            });
+        });
+
+        drinkInfoClose.addEventListener('click', () => {
+            drinkInfoModal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === drinkInfoModal) {
+                drinkInfoModal.style.display = 'none';
+            }
+        });
+
+
+    // Back to menu handler
+        document.querySelectorAll('.drink-details .btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                if (this.classList.contains('order-btn')) return; // Skip order buttons
+                e.preventDefault();
+                document.getElementById('menu').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+
+        // Order modal
+        const modal = document.getElementById('order-modal');
+        const closeBtn = document.querySelector('.close');
+        const orderForm = document.getElementById('order-form');
+
+        document.querySelectorAll('.order-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const drink = this.getAttribute('data-drink');
+                const varieties = JSON.parse(this.getAttribute('data-varieties'));
+                document.getElementById('drink-type').value = drink;
+                const varietySelect = document.getElementById('variety');
+                varietySelect.innerHTML = '';
+                varieties.forEach(v => {
+                    const option = document.createElement('option');
+                    option.value = v;
+                    option.textContent = v;
+                    varietySelect.appendChild(option);
+                });
+                modal.style.display = 'block';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+
+        orderForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const drink = document.getElementById('drink-type').value;
+            const variety = document.getElementById('variety').value;
+            const quantity = document.getElementById('quantity').value;
+            const name = document.getElementById('customer-name').value;
+            const email = document.getElementById('customer-email').value;
+            const phone = document.getElementById('customer-phone').value;
+
+            // Store order data for checkout
+            const priceMap = {
+                'Latte': 1.50,
+                'Cold Drink': 1.20,
+                'Cocktails': 6.75,
+                'Hot Chocolate': 3.00
+            };
+            
+            const price = priceMap[drink] || 0;
+            const total = (price * quantity).toFixed(2);
+
+            // Store in sessionStorage for checkout
+            const orderData = {
+                drink,
+                variety,
+                quantity: parseInt(quantity),
+                name,
+                email,
+                phone,
+                price,
+                total
+            };
+
+            sessionStorage.setItem('currentOrder', JSON.stringify(orderData));
+
+            // Hide order modal and show checkout modal
+            modal.style.display = 'none';
+            showCheckout(orderData);
+        });
+
+        // Checkout functionality
+        const checkoutModal = document.getElementById('checkout-modal');
+        const checkoutCloseBtn = checkoutModal.querySelector('.close');
+        const paymentForm = document.getElementById('payment-form');
+        const backToOrderBtn = document.getElementById('back-to-order');
+
+        function showCheckout(orderData) {
+            // Populate checkout summary
+            const checkoutItems = document.getElementById('checkout-items');
+            checkoutItems.innerHTML = `
+                <div class="checkout-item">
+                    <span>${orderData.variety}</span>
+                    <span>$${orderData.price.toFixed(2)}</span>
+                </div>
+                <div class="checkout-item">
+                    <span>Quantity:</span>
+                    <span>${orderData.quantity}</span>
+                </div>
+                <div class="checkout-item">
+                    <span>Subtotal:</span>
+                    <span>$${orderData.total}</span>
+                </div>
+            `;
+            document.getElementById('checkout-total').textContent = orderData.total;
+            
+            checkoutModal.style.display = 'block';
+        }
+
+        checkoutCloseBtn.addEventListener('click', () => {
+            checkoutModal.style.display = 'none';
+            sessionStorage.removeItem('currentOrder');
+        });
+
+        backToOrderBtn.addEventListener('click', () => {
+            checkoutModal.style.display = 'none';
+            modal.style.display = 'block';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === checkoutModal) {
+                checkoutModal.style.display = 'none';
+            }
+        });
+
+        paymentForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const orderData = JSON.parse(sessionStorage.getItem('currentOrder'));
+            const cardName = document.getElementById('card-name').value;
+            const cardNumber = document.getElementById('card-number').value;
+            const expiry = document.getElementById('expiry').value;
+            const cvv = document.getElementById('cvv').value;
+
+            // Validate card number (basic check)
+            if (cardNumber.replace(/\s/g, '').length !== 16) {
+                alert('Please enter a valid 16-digit card number');
+                return;
+            }
+
+            // Simulate payment processing
+            alert(`Payment successful!\n\nOrder Details:\nDrink: ${orderData.variety}\nQuantity: ${orderData.quantity}\nTotal: $${orderData.total}\n\nCard ending in: ${cardNumber.slice(-4)}\n\nThank you for your order!`);
+            
+            // Reset and close
+            checkoutModal.style.display = 'none';
+            paymentForm.reset();
+            sessionStorage.removeItem('currentOrder');
+        });
+
+    
+    </script>
+</body>
+</html>
